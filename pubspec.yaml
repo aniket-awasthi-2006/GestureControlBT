@@ -9,6 +9,7 @@ environment:
 dependencies:
   flutter:
     sdk: flutter
+  flutter_bluetooth_serial_plus: ^0.5.1
 
 dev_dependencies:
   flutter_test:
